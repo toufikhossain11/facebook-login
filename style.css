@@ -1,0 +1,74 @@
+.roboto-facebook {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+        .facebook-login{
+            display: flex;
+            max-width: 1200px;
+            margin: 120px auto;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+
+        }
+        .content{
+            font-size: 1rem;
+            font-weight: 400;
+        }
+        .title{
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1877F2;
+            margin: 0%;
+        }
+        .form-box{
+            /* border: 1px solid red; */
+            max-width: 450px;
+            max-height: auto;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 2px 2px 15px 1px gray;
+            background-color: rgb(254, 255, 255);
+            padding: 15px;
+           
+        }
+        .form-box p {
+            margin: 5px 0;
+            text-align: left;
+            font-size: 12px;
+            font-weight: 400;
+            
+        }
+        .input-op{
+            width: 200px;
+            height: 20px;
+        }
+        .btn{
+            width: 200px;
+            background-color: #1877F2;
+            padding: 5px ;
+            border: 0;
+            border-radius: 5px;
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .forget{
+            color: #1877F2;
+            font-size: .7rem;
+            font-weight: 400;
+            text-decoration: none;
+        }
+        .Cratet-btn{
+            width: 150px;
+            background-color: rgba(3, 168, 83, 0.773);
+            border: 0;
+            color: white;
+            height: 30px;
+            border-radius: 5px;
+            margin: 15px auto;
+            cursor: pointer;
+        }
